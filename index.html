@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geoanalítica aumentada con IA</title>
+<style>
+  :root { --fondo: #ffffff; --texto: #222222; --suave: #5f6b76; --acento: #2c5d8a;
+    --acento-claro: #e8f0f8; --borde: #d9dee3; }
+  body { margin: 0; background: var(--fondo); color: var(--texto);
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  header { padding: 32px 16px 16px; max-width: 860px; margin: 0 auto;
+    border-bottom: 3px solid var(--acento-claro); }
+  h1 { color: var(--acento); margin: 0 0 6px; font-size: clamp(28px, 5vw, 44px); }
+  header p { color: var(--suave); margin: 0; }
+  main { max-width: 860px; margin: 0 auto; padding: 16px; }
+  a.modulo { display: block; padding: 16px; margin: 12px 0; border: 1px solid var(--borde);
+    border-radius: 8px; color: var(--texto); text-decoration: none; }
+  a.modulo:hover { background: var(--acento-claro); }
+  a.modulo b { color: var(--acento); font-size: 20px; }
+  a.modulo span { display: block; color: var(--suave); margin-top: 4px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Geoanalítica aumentada con IA</h1>
+  <p>Sociedad Ecuatoriana de Estadística · Ricardo Robayo Martínez · Presentaciones del curso</p>
+</header>
+<main>
+  <a class="modulo" href="01_introduccion/index.html">
+    <b>01 · Introducción a la geoanalítica con Python</b>
+    <span>Dato espacial, John Snow y Tobler, puntos-líneas-polígonos, sistemas de coordenadas y los tres tipos de datos espaciales.</span>
+  </a>
+  <a class="modulo" href="02_operaciones/index.html">
+    <b>02 · Datos y operaciones espaciales</b>
+    <span>Tres tipos de datos, uniones por código, relaciones espaciales, conteo y tasa, buffers, disolución y mapas coropléticos, de puntos y de calor.</span>
+  </a>
+  <a class="modulo" href="03_tratamiento/index.html">
+    <b>03 · Tratamiento de datos</b>
+    <span>Diagnóstico de calidad, direcciones con reglas e IA, geocodificación y el semáforo de calidad de coordenadas.</span>
+  </a>
+  <a class="modulo" href="04_tableros/index.html">
+    <b>04 · Tableros en Streamlit</b>
+    <span>Páginas, filtros en cadena, mapas conectados con clic, memoria con SQLite y cómo revisar una página creada con IA.</span>
+  </a>
+  <a class="modulo" href="05_agentes/index.html">
+    <b>05 · Agentes de IA para geoanalítica</b>
+    <span>Qué es un agente, el equipo coordinador–especialista, memoria y bitácora en SQLite, seguridad y el chat del tablero.</span>
+  </a>
+  <a class="modulo" href="06_accesibilidad/index.html">
+    <b>06 · Accesibilidad y cobertura</b>
+    <span>Las calles como red: rutas, isócronas, población cubierta con el Censo 2022 y los scripts para preparar su propia zona.</span>
+  </a>
+  <a class="modulo" href="07_estadistica/index.html">
+    <b>07 · Estadística espacial</b>
+    <span>Escala y autocorrelación, quién es vecino, I de Moran, zonas calientes con LISA y Getis-Ord, y grupos de puntos con HDBSCAN.</span>
+  </a>
+  <a class="modulo" href="08_geoestadistica/index.html">
+    <b>08 · Geoestadística y machine learning</b>
+    <span>Estaciones reales del INAMHI: variograma y kriging con su incertidumbre; el espacio como variables; random forest, XGBoost y procesos gaussianos frente al kriging; el dato real frente al modelo global.</span>
+  </a>
+  <a class="modulo" href="09_modelos/index.html">
+    <b>09 · Machine learning, deep learning y cierre</b>
+    <span>La nota honesta con validación espacial, Optuna, SHAP, red neuronal y red de grafos con datos reales del ECU 911; el caso de negocio de Iowa y la demo final del producto.</span>
+  </a>
+</main>
+</body>
+</html>
